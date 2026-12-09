@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 import * as loginPage from '../page-objects/Login'
-import { readLoginData, getAuthSessionPath } from '../utils/AuthFileUtlis'
+import { readLoginData, getAuthSessionPath } from '../../utils/AuthFileUtlis'
 
 test('authenticate', async ({ page }) => {
 
@@ -23,6 +23,5 @@ test('authenticate', async ({ page }) => {
     } else {
         console.warn('No valid credentials found')
     }
-
 
 })
